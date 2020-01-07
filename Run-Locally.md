@@ -1,0 +1,5 @@
+- open visual studio 2019 as admin
+- set Kudu.Services.Web as start-up project
+- Add an enviroment variable Home = 'PATH'
+- create home directory
+- run as IIS Express
